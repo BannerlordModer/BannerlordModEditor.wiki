@@ -8,10 +8,4 @@ Welcome to the BannerlordModEditor wiki!
 5. 低代码编程，实现游戏内的一些常见功能。
 
 ## 基本路线
-- [ ] 实现加载和保存项目
-- [ ] 使用butr的mod模版建立空白mod
-- [ ] 一键安装 .Net SDK
-- [ ] 自动识别骑砍2安装目录
-- [ ] 自动使用骑砍游戏内的xsd对xml文件进行校验
-- [ ] 提供普通的Clickonce一键安装包
-- [ ] 上架微软应用商店
+详见 https://github.com/BannerlordModer/BannerlordModEditor/milestone/1
